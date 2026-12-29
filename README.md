@@ -38,3 +38,17 @@ Building Keepr has involved learning about:
 Project Status
 
 Currently in development, with Android testing completed and further platform testing and release preparation underway.
+
+## App Screenshots
+
+### Keepr Home
+![Keepr Screenshot](IMG_4009.jpeg)
+
+### App Screen 2
+![Keepr Screenshot](IMG_4011.jpeg)
+
+### App Screen 3
+![Keepr Screenshot](IMG_4012.jpeg)
+
+### App Screen 4
+![Keepr Screenshot](IMG_4013.jpeg)
