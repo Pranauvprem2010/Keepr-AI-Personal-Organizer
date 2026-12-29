@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="09378461-06C0-4606-9E1C-1A5D91394292.png" width="100" alt="Keepr App Icon">
+</p>
 Keepr – AI-Powered Personal Organizer
 
 An AI-powered personal organizer designed to help people remember important information, organize their belongings, and manage everyday reminders.
